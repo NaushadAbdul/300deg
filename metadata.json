@@ -1,0 +1,6 @@
+{
+  "name": "300 Degrees Authentic Pizzeria",
+  "description": "Premium wood-fired artisan pizzeria and cozy cafe website in Vijayawada offering handmade pizzas, fresh ingredients, and signature beverages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
